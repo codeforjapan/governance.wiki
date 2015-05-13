@@ -1,7 +1,5 @@
-Code for Japan の今後を皆で考える
+Code for Japan 資料
 -----------
-
-### Code for Japan 資料
 
 * [定款](http://code4japan.org/teikan)
 
