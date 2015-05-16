@@ -21,7 +21,7 @@ Code for Japan 資料
 * [Code for Japan の今後を皆で考える会 Vol.2 ](#Code for Japan の今後を皆で考える会 Vol.2)
 * [Code for Japan の今後を皆で考える会 Vol.3 ](#Code for Japan の今後を皆で考える会 Vol.3)
 
-#### Code for Japan の今後を皆で考える会 Vol.1
+#### Code for Japan の今後を皆で考える会 Vol.1 （兼2014年度事業報告）
 - 日時、場所：2015/05/10(日) 13:00-19:00@MTL
 - [Doorkeeperイベント](https://codeforjapan.doorkeeper.jp/events/24766)
 - [議事録 (Google Document)](https://docs.google.com/document/d/1pBvuzt4ZDAqB9Bk3i5KHMD8TpvZmiN22T1xiWMXkh-Q/edit)
