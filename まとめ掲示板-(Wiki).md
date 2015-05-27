@@ -30,6 +30,8 @@ Code for Japan 資料
 #### Code for Japan の今後を皆で考える会 Vol.2
 - 日時、場所：2015/05/27(水) 20:00-22:00@オンライン
 - [Facebookイベント](https://www.facebook.com/events/907277749331706/)
+- [事務局側の考えを提示した資料](https://goo.gl/WpjCdz)
+- [Code for Japan の今後について考える会 議論用シート](https://docs.google.com/document/d/1pfxTSYc63qtTTdcfpmjR7H7kpxFEtihgPjANY5NZsv8/edit?pli=1)
 
 #### Code for Japan の今後を皆で考える会 Vol.3
 - 日時、場所：2015/06/10(水) 19:00-21:00@Tech Lab Paak
