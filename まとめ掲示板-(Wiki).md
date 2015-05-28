@@ -31,6 +31,7 @@ Code for Japan 資料
 - [関さんのスライド(CfJ2014年度事業報告)(keynote)](https://drive.google.com/file/d/0B3JGwhMm-ribRWYzYnp5TXJQdFk/view)
 
 #### Code for Japan の今後を皆で考える会 Vol.2
+
 ##### イベントページ(兼記録)
 - 日時、場所：2015/05/27(水) 20:00-22:00@オンライン
 - [Facebookイベント](https://www.facebook.com/events/907277749331706/)
@@ -46,6 +47,10 @@ Code for Japan 資料
 - [当日(2015-05-27)ログ] (https://cfj.slack.com/archives/governance/s1432652400000000)
 
 #### Code for Japan の今後を皆で考える会 Vol.3
+
+##### イベントページ(兼記録)
 - 日時、場所：2015/06/10(水) 19:00-21:00@Tech Lab Paak
 - [Facebookイベント](https://www.facebook.com/events/730916797017512/)
+
+##### 関連ドキュメント
  
