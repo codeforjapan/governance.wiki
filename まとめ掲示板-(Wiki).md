@@ -47,4 +47,4 @@ Code for Japan 資料
 - [Facebookイベント](https://www.facebook.com/events/730916797017512/)
 
 ##### 関連ドキュメント
- 
+- [議事録 (Google Document)](https://docs.google.com/document/d/141IJhkjHJo9Fwu8JU3drWi0nWA47tJtYDJXKmNJTKGY/edit)
