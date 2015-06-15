@@ -54,7 +54,7 @@ Code for Japan 資料
 
 ### 草案検討グループ
 
-下記のメンバーで草案の作成を始めています。
+下記のメンバーでCfJの運営員会等の組織の草案の作成を始めています。
 草案がまとまり次第に公開して皆様と意見交換する予定です。
 
 | 項目              | 内容            |
@@ -66,6 +66,7 @@ Code for Japan 資料
 | Meetings | Teleconferences: Skype (Lync) |
 |          | Face-to-face meetings: TBD |
 |          | Online discussion: FBメッセージ、Slack #TBD | 
+| Scope    | CfJの運営員会等の組織の草案の作成をする |
 
 #### 草案まとめのマイルストーン (6/15現在(あくまでも予定です))
 * 6/20; 各自の私案を提案の期限
