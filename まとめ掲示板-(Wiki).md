@@ -67,8 +67,9 @@ Code for Japan 資料
 |          | Face-to-face meetings: TBD |
 |          | Online discussion: FBメッセージ、Slack #TBD | 
 | Scope    | CfJの運営員会等の組織の草案の作成をする |
+| Success Criteria | 意見交換のたたき台となる、CfJの運営員会等の組織の草案 |
 
-#### 草案まとめのマイルストーン (6/15現在(あくまでも予定です))
+#### Milestones (6/15現在(あくまでも予定です))
 * 6/20; 各自の私案を提案の期限
 * 6/20-6/24; オンラインで摺り合わせ
 * 6/25; オンラインMTGで草案をまとめる
