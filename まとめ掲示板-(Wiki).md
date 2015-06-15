@@ -60,7 +60,7 @@ FBのスレッドで草案の作成を始めています。
 | End date         | 2015/06/30     |
 | Confidentiality	 | private        | 
 | Chairs           | 関さん          |
-| Team Member | 理事(関さん、高木さん、白川さん)、事務局長 松原さん、角さん、福島さん、鈴木まなみさん、小俣 |
+| Team Members | 理事(関さん、高木さん、白川さん)、事務局長 松原さん、角さん、福島さん、鈴木まなみさん、小俣 |
 | Meetings | Teleconferences: Skype (Lync) |
 |          | Face-to-face meetings: TBD |
 |          | Online discussion: FBメッセージ、Slack #TBD | 
