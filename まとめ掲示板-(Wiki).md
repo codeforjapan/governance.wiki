@@ -67,7 +67,7 @@ Code for Japan 資料
 |          | Face-to-face meetings: TBD |
 |          | Online discussion: FBメッセージ、Slack #TBD | 
 | Scope    | CfJの運営員会等の組織の草案の作成をする |
-| Success Criteria | 意見交換のたたき台となる、CfJの運営員会等の組織の草案 |
+| Success Criteria | 意見交換のたたき台となる、CfJの運営員会等の組織の草案を作成した |
 | Deliverables | CfJの運営員会等の組織の草案のドキュメント |
 
 #### Milestones (6/15現在(あくまでも予定です))
