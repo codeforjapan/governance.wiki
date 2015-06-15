@@ -52,9 +52,8 @@ Code for Japan 資料
 - [これまでの総括（天野）(2015/06/11 提案)](https://docs.google.com/document/d/1-EU8QMDFT5IoB-JUEgaGf2SJ5NDfKktfmhLrSlRwZnE/)
 
 ### 草案検討グループ
-FBのスレッドで草案の作成を始めています。
 
-草案作成グループ定義
+FBのスレッドで草案の作成を始めています。
 
 | 項目              | 内容            |
 |:-----------------|:---------------|
