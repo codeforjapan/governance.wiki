@@ -50,6 +50,7 @@ Code for Japan 資料
 - [議事録 (Google Document)](https://docs.google.com/document/d/141IJhkjHJo9Fwu8JU3drWi0nWA47tJtYDJXKmNJTKGY/)
 - [CfJ_今後を考える_小俣案 (2015/06/02 提案)](https://docs.google.com/document/d/1GYpjucII4JQUzU8yfOLmwyGcoIeeoPYXAIdjF9C6KK4/)
 - [これまでの総括（天野）(2015/06/11 提案)](https://docs.google.com/document/d/1-EU8QMDFT5IoB-JUEgaGf2SJ5NDfKktfmhLrSlRwZnE/)
+- [Brigade評議会](https://github.com/codeforjapan/brigade-council)
 
 ### 草案検討グループ
 
