@@ -50,3 +50,15 @@ Code for Japan 資料
 - [議事録 (Google Document)](https://docs.google.com/document/d/141IJhkjHJo9Fwu8JU3drWi0nWA47tJtYDJXKmNJTKGY/)
 - [CfJ_今後を考える_小俣案 (2015/06/02 提案)](https://docs.google.com/document/d/1GYpjucII4JQUzU8yfOLmwyGcoIeeoPYXAIdjF9C6KK4/)
 - [これまでの総括（天野）(2015/06/11 提案)](https://docs.google.com/document/d/1-EU8QMDFT5IoB-JUEgaGf2SJ5NDfKktfmhLrSlRwZnE/)
+
+### 草案検討グループ
+FBのスレッドで草案の作成を始めています。
+
+#### 草案作成メンバー  
+理事(関さん、高木さん、白川さん)、事務局長 松原さん、角さん、福島さん、鈴木まなみさん、小俣
+
+#### 草案まとめのマイルストーン (6/15現在(あくまでも予定です))
+* 6/20; 各自の私案を提案の期限
+* 6/20-6/24; オンラインで摺り合わせ
+* 6/25; オンラインMTGで草案をまとめる
+
