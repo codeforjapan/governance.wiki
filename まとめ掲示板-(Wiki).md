@@ -51,7 +51,7 @@ Code for Japan 資料
 - [CfJ_今後を考える_小俣案 (2015/06/02 提案)](https://docs.google.com/document/d/1GYpjucII4JQUzU8yfOLmwyGcoIeeoPYXAIdjF9C6KK4/)
 - [これまでの総括（天野）(2015/06/11 提案)](https://docs.google.com/document/d/1-EU8QMDFT5IoB-JUEgaGf2SJ5NDfKktfmhLrSlRwZnE/)
 - [Brigade評議会](https://github.com/codeforjapan/brigade-council)
-- [「Code for Japan の原則明文化」プロジェクト(2014/01/07 確定)](https://docs.google.com/document/d/1hP0HeT4HU6VqRqKs8-ntWEO1IFTmJMFlMdCttEnZ9UE/edit)
+- [「Code for Japan の原則明文化」プロジェクト(2014/01/07)](https://docs.google.com/document/d/1hP0HeT4HU6VqRqKs8-ntWEO1IFTmJMFlMdCttEnZ9UE/edit)
 
 ### 草案検討グループ
 
