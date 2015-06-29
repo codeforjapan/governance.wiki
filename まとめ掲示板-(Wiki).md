@@ -84,7 +84,6 @@ Code for Japan 資料
 * <del>6/25; オンラインMTGで草案をまとめる</del>
 * <del>各自の私案取りまとめ中</del>
 
-
 ### CfJ新体制検討グループ
 
 CfJ草案検討グループでは、6月末を目処にCfJ新組織の草案の完成を目指して参りました。しかしながら、現時点(6/29)の進捗で、草案作成完了までもう少し時間がかかりそうです。
@@ -107,6 +106,10 @@ Slackの#governance-councilチャンネルは、草案検討グループのメ�
 | Scope    | CfJの運営員会等の組織案を作成する |
 | Success Criteria | CfJの運営員会等の組織を作成した |
 | Deliverables | CfJの運営員会等の組織ドキュメント |
+
+#### Deliverables
+- [Code for Japan 新体制 組織図（案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=0)
+- [Code for Japan 新体制 組織図 比較資料](https://docs.google.com/spreadsheets/d/10RItNbLyd-n7vS8mqWpma8CoJVsK7GUGMw9FPoISRN8/edit#gid=1427538872)
 
 #### Milestones
 * TBD
