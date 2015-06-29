@@ -53,14 +53,17 @@ Code for Japan 資料
 - [Brigade評議会](https://github.com/codeforjapan/brigade-council)
 - [「Code for Japan の原則明文化」プロジェクト(2014/01/07)](https://docs.google.com/document/d/1hP0HeT4HU6VqRqKs8-ntWEO1IFTmJMFlMdCttEnZ9UE/edit)
 
-### 草案検討グループ
+### 草案検討グループ **(CLOSED) 6/29更新**
+
+** CfJ草案検討グループはクローズとなりました **
 
 下記のメンバーでCfJの運営員会等の組織の草案の作成を始めています。
 草案がまとまり次第に公開して皆様と意見交換する予定です。
 
 | 項目              | 内容            |
 |:-----------------|:---------------|
-| End date         | <del>2015/06/30</del> -> TBD    |
+| Status           | Done           |
+| End date         | <del>2015/06/30</del> -> 2015/06/29)    |
 | Confidentiality	 | private        | 
 | Chairs           | 関さん          |
 | Team Members | 理事(関さん、高木さん、白川さん)、事務局長 松原さん、角さん、福島さん、鈴木まなみさん、小俣 |
@@ -71,11 +74,9 @@ Code for Japan 資料
 | Success Criteria | 意見交換のたたき台となる、CfJの運営員会等の組織の草案を作成した |
 | Deliverables | CfJの運営員会等の組織の草案のドキュメント |
 
-#### Milestones (6/25更新)
-各自の私案のまとめに時間が掛かっていて、当初の予定から遅れが発生しています。
-申し訳けありませんがお知らせ出来るまでしばらく時間をいただきたいと思います。
+#### Milestones (6/29更新)
 
 * <del>6/20; 各自の私案を提案の期限</del>
 * <del>6/20-6/24; オンラインで摺り合わせ</del>
 * <del>6/25; オンラインMTGで草案をまとめる</del>
-* 各自の私案取りまとめ中
+* <del>各自の私案取りまとめ中</del>
