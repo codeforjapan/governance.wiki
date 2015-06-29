@@ -96,6 +96,7 @@ Slackの#governance-councilチャンネルは、草案検討グループのメ�
 | 項目              | 内容            |
 |:-----------------|:---------------|
 | Status           | Open           |
+| Start date       | 2015/06/29     |
 | End date         | TBD            |
 | Confidentiality	 | public      | 
 | Chairs           | 関さん          |
