@@ -132,7 +132,7 @@ Code for Japan の今後の体制についての発表と、質問に対する�
 ※18:30開場となりますので、それ以降にお越しください。
 
 ##### 関連ドキュメント
-- [Code for Japan 新体制 組織図（案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=0)
+- [Code for Japan 新体制 組織図（最終案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=438363856)
 
 ##### Google Hangouts 録画
 - TBD
