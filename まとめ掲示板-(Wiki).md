@@ -128,8 +128,8 @@ Code for Japan の今後の体制についての発表と、質問に対する�
 - 場所：[TECH LAB PAAK](http://techlabpaak.com/)
 - [Facebookイベント](https://www.facebook.com/events/1499294297062787/)
 
-※貸し切りではありませんので周りの方にご迷惑のないようお願いします。
-※18:30開場となりますので、それ以降にお越しください。
+* 貸し切りではありませんので周りの方にご迷惑のないようお願いします。
+* 18:30開場となりますので、それ以降にお越しください。
 
 ##### 関連ドキュメント
 - [Code for Japan 新体制 組織図（最終案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=438363856)
