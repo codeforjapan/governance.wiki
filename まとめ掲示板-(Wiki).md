@@ -135,7 +135,7 @@ Code for Japan の今後の体制についての発表と、質問に対する�
 - [Code for Japan 新体制 組織図（最終案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=438363856)
 
 ##### Google Hangouts 録画
-- TBD
+- [ハングアウトイベントページ](https://plus.google.com/events/cdnm04aecmnvlg4v28qrhm3svio
 
 ##### #governance | Code for Japan Slack
 - Slack - https://github.com/codeforjapan/governance
