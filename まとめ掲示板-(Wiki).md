@@ -95,9 +95,9 @@ Slackの#governance-councilチャンネルは、草案検討グループのメ�
 
 | 項目              | 内容            |
 |:-----------------|:---------------|
-| Status           | Open           |
+| Status           | Close          |
 | Start date       | 2015/06/29     |
-| End date         | TBD            |
+| End date         | 2015/07/16            |
 | Confidentiality	 | public      | 
 | Chairs           | 関さん          |
 | Team Members | 理事(関さん、高木さん、白川さん)、事務局長 松原さん、角さん、福島さん、鈴木まなみさん、小俣 |
@@ -114,3 +114,28 @@ Slackの#governance-councilチャンネルは、草案検討グループのメ�
 
 #### Milestones
 * TBD
+
+### Code for Japan を考える会 vol.4
+Code for Japan の今後の体制についての発表と、質問に対する回答を行う会を開催します。
+
+前回までの会で決まったように、運営委員会の体制について、検討担当の間でミーティングを行いました。
+今回の会では、検討メンバーで考えた運営委員会の体制について、意見をもらい、回答する場としたいと思います。
+オンラインでの参加も予定しています。
+今回の会で、運営委員会の形が決まり、新体制の組織作りが始まります！
+
+##### イベントページ(兼記録)
+- 日時：2015/07/28(火) 19:00 - 21:00
+- 場所：[TECH LAB PAAK](http://techlabpaak.com/)
+- [Facebookイベント](https://www.facebook.com/events/1499294297062787/)
+
+※貸し切りではありませんので周りの方にご迷惑のないようお願いします。
+※18:30開場となりますので、それ以降にお越しください。
+
+##### 関連ドキュメント
+- [Code for Japan 新体制 組織図（案）](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=0)
+
+##### Google Hangouts 録画
+- TBD
+
+##### #governance | Code for Japan Slack
+- Slack - https://github.com/codeforjapan/governance
