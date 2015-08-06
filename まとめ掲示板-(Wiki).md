@@ -139,3 +139,14 @@ Code for Japan の今後の体制についての発表と、質問に対する�
 
 ##### #governance | Code for Japan Slack
 - Slack - https://github.com/codeforjapan/governance
+
+##### 関連ドキュメント
+- [議事録 (Google Document)](https://docs.google.com/document/d/1jszKutohkBjLvHQHUuZEkm-FTOUVbSlUtoIXFUqDDuk/edit)
+- [Code for Japan 新体制 組織図](https://docs.google.com/spreadsheets/d/1FkHtmMKcPFQlo72fuPsP9u6jSucvyoMZTtVS-41h9eg/edit#gid=438363856)
+- [Code for Japanの運営委員を募集します](https://www.facebook.com/groups/codeforjapan/permalink/408144372727469/)
+
+#### Milestones
+今期までの運営委員を決める
+* 8/10頃; 運営員募集締め切り
+* 8月中; キックオフ
+* 9月; 稼働
