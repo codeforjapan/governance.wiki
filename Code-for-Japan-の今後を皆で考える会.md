@@ -27,7 +27,7 @@ Code for Japanの活動の今後の活動の議論は、**Slack**の**#governanc
 
 過去の議論についてはまとめ掲示板に掲載しています。議論の経過については下記のリンクを参照ください。
 
-* [過去の議論 まとめ掲示板 (Wiki)][3]
+* [過去の議論 Code for Japan の今後を皆で考える会 - まとめ掲示板 (Wiki)][3]
 
 [1]:https://www.facebook.com/groups/codeforjapan/
 [2]:https://cfj.slack.com/messages/governance/
